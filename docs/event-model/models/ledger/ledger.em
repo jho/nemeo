@@ -63,14 +63,13 @@ slice "Review Imported Transactions" {
 slice "Find Transactions to Categorize" {
   view Transactions Needing Categories from "Transaction Imported"
   ui Categorization Review Screen @User
-  processor Categorization Automation
 }
 
 slice "Categorize Transactions Automatically" {
+  processor Categorization Automation from "Transactions Needing Categories"
   command Categorize Transactions
   event Transactions Categorized @Transaction public
 }
-arrow Categorization Automation -> Categorize Transactions
 
 slice "Find Uncategorized Exceptions" {
   view Uncategorized Transactions from "Transactions Categorized"
@@ -80,14 +79,13 @@ slice "Find Uncategorized Exceptions" {
 slice "Find Transfer Candidates" {
   view Transfer Candidates from "Transactions Categorized"
   ui Transfer Review Screen @User
-  processor Transfer Matching Automation
 }
 
 slice "Suggest Transfer Match" {
+  processor Transfer Matching Automation from "Transfer Candidates"
   command Suggest Transfer Match
   event Transfer Match Suggested @Transaction
 }
-arrow Transfer Matching Automation -> Suggest Transfer Match
 
 slice "Review Transfer Suggestion" {
   view Transfer Suggestions from "Transfer Match Suggested"
@@ -126,14 +124,13 @@ slice "Remember Category Correction" {
 slice "Find Applicable Category Rules" {
   view Applicable Category Rules from "Category Rule Saved"
   ui Categorization Review Screen @User
-  processor Category Rule Automation
 }
 
 slice "Apply Category Rule" {
+  processor Category Rule Automation from "Applicable Category Rules"
   command Apply Category Rule
   event Category Rule Applied @Transaction public
 }
-arrow Category Rule Automation -> Apply Category Rule
 
 slice "Edit Transaction Category" {
   ui Transaction Detail Screen @User
