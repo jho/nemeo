@@ -6,6 +6,7 @@ status: ready-to-implement
 ratifiedBy: jho
 ratifiedOn: 2026-11-09
 ratifiedHash: sha256:b8b0a8daac2aed2c6bde85a8ec9b0aaa6faefe79ca31c08fec63d00addd34f33
+ratifiedSections: (preamble)=246ca1205b0aac83; Alternate & Error Flows=a560290bc71727ce; Application API contract=e4cf28a4b84159e5; Command / Input=24078dca794c5199; Consumed by=1f4fbdb97aaa0bd1; Dependencies & Read Models Affected=23e7ccb8d6c5d01d; Event(s) Emitted=e0c0cda720047203; Intent=4824aaae2cba2b66; Invariants / Business Rules=f6de21685ef5a50a; Non-Functional Requirements=38a660f3e93de67b; Open Questions=e6c599c152bfadb8; Read Model / View=e083c2e07583709c; Scenarios (Given / When / Then)=6f08a660da7a6d12; Trigger=f1f242abcd6789e9; Trigger & Actor=8c21239448795f7a
 meaningConfirmed: true
 reviewedBy: jho
 reviewedOn: 2026-11-09
