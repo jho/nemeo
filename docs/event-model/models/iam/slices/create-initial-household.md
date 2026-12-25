@@ -5,6 +5,9 @@ swimlane: User → Household
 status: ready-to-implement
 ratifiedBy: jho (backlog export)
 ratifiedOn: 2026-10-23
+ratifiedHash: sha256:ff82abe3fa17e2fb31f60d3d6b3a0d06ca5f64a49ee4c701b7428ed6010b3e4b
+ratifiedSections: (preamble)=66471483b0a3ea6b; Application API contract=63227b415913b396; Domain behavior=0e93fd2f1e5f036e; Intent=cf79f9e786a9b402; Invariants=7293fd2b95597f5d; Open questions=f039d08d2b56ae2f; Scenarios=b74f7c1ecfed26c9; Verification notes=79b5188c54712017
+ratifiedHashBaseline: 2026-12-25
 version: 1
 ---
 # Slice: Create Initial Household

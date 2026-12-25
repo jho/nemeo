@@ -46,9 +46,9 @@ paths:
                 type: string
   /v1/households:
     post:
-      operationId: HttpCommands_createInitialHousehold
+      operationId: HttpHouseholds_createInitialHousehold
       description: |-
-        EM mapping: iam / create-initial-household / Commands.createInitialHousehold.
+        EM mapping: iam / create-initial-household / Household.createInitialHousehold.
         The authenticated principal supplies userId; the HTTP body supplies name.
       parameters: []
       responses:
@@ -70,8 +70,8 @@ paths:
             schema:
               $ref: "#/components/schemas/CreateInitialHouseholdRequest"
     get:
-      operationId: HttpViews_getCurrentHousehold
-      description: "EM mapping: iam / view-current-household / Views.getCurrentHousehold."
+      operationId: HttpHouseholds_getCurrentHousehold
+      description: "EM mapping: iam / view-current-household / Household.getCurrentHousehold."
       parameters: []
       responses:
         "200":
@@ -82,8 +82,8 @@ paths:
                 $ref: "#/components/schemas/HouseholdCollectionResponse"
   /v1/users/me:
     get:
-      operationId: HttpViews_getCurrentUser
-      description: "EM mapping: iam / view-current-user / Views.getCurrentUser."
+      operationId: HttpUsers_getCurrentUser
+      description: "EM mapping: iam / view-current-user / User.getCurrentUser."
       parameters: []
       responses:
         "200":

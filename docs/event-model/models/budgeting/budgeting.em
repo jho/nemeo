@@ -1,4 +1,4 @@
-model "Budgeting"
+model "Budgeting" owner "@jho" api per-resource
 
 persona User
 persona HouseholdViewer
@@ -15,10 +15,10 @@ slice "Create Initial Budget" {
 
 slice "Prepare Category Initialization" {
   view Category Initialization Inputs from "Budget Created"
-  processor Category Taxonomy Initializer
 }
 
 slice "Create Category" {
+  processor Category Taxonomy Initializer from "Category Initialization Inputs"
   command Create Category
   event Category Created @Category
 }
@@ -26,10 +26,10 @@ arrow Category Taxonomy Initializer -> Create Category
 
 slice "Prepare Budget Category Membership" {
   view Categories To Add from "Category Created"
-  processor Budget Category Initializer
 }
 
 slice "Add Category To Budget" {
+  processor Budget Category Initializer from "Categories To Add"
   command Add Category To Budget
   event Category Added To Budget @Budget
 }
@@ -37,10 +37,10 @@ arrow Budget Category Initializer -> Add Category To Budget
 
 slice "Prepare Category Targets" {
   view Target Inference Inputs from "Budget Created", "Category Added To Budget"
-  processor Target Inference Automation
 }
 
 slice "Propose Category Target" {
+  processor Target Inference Automation from "Target Inference Inputs"
   command Propose Category Target
   event Category Target Proposed @Category
 }
@@ -87,23 +87,24 @@ slice "Show Recalculated Budget Progress" {
 
 slice "Prepare Pace Evaluation" {
   view Pace Evaluation Inputs from "Budget Progress Calculated"
-  processor Pace Evaluation Automation
 }
 
 slice "Evaluate Category Pace" {
+  processor Pace Evaluation Automation from "Pace Evaluation Inputs"
   command Record Category Pace Status
   event Category Pace Status Recorded @Category
 }
 arrow Pace Evaluation Automation -> Record Category Pace Status
 
 slice "Show Monthly Dashboard" {
-  view Monthly Budget Dashboard from "Budget Progress Calculated", "Category Pace Status Recorded"
+  view Monthly Budget Dashboard from "Budget Progress Calculated"
   ui Budget Dashboard Screen @User
 }
 
 slice "Show Pace Warnings" {
   view Current Pace Warnings from "Category Pace Status Recorded"
-  ui Pace Warning Panel @User
+  ui Budget Dashboard Screen @User
+  ui Family Progress Screen @HouseholdViewer
 }
 
 slice "Dismiss Pace Warning" {
@@ -141,11 +142,16 @@ slice "Show Automation State" {
 }
 
 slice "Read Budget Through MCP" {
-  view MCP Budget Data from "Budget Progress Calculated", "Category Pace Status Recorded"
+  view MCP Budget Data from "Budget Progress Calculated"
+  ui MCP Budget Query @Agent
+}
+
+slice "Read Pace Warnings Through MCP" {
+  view MCP Pace Warnings from "Category Pace Status Recorded"
   ui MCP Budget Query @Agent
 }
 
 slice "View Household Dashboard" {
-  view Shared Budget Dashboard from "Budget Progress Calculated", "Category Pace Status Recorded"
+  view Shared Budget Dashboard from "Budget Progress Calculated"
   ui Family Progress Screen @HouseholdViewer
 }

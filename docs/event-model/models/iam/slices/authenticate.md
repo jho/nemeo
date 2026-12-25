@@ -5,6 +5,9 @@ swimlane: User → User
 status: ready-to-implement
 ratifiedBy: jho (backlog export)
 ratifiedOn: 2026-10-23
+ratifiedHash: sha256:a7ef9c970c80a973d2e22a78d819e8853594b1accedd9500bb48ff9f8e975130
+ratifiedSections: (preamble)=502a326d75303148; Alternate and error flows=ec5edcf4e090e09d; Application API contract=c22723f40e6de5c0; Command fields=a05c8e6f8da1978a; Domain behavior=604aadab1c2615bb; Event facts=80a4ca588b2a04ee; Intent=58c4e5cb07980986; Invariants=dc23b25411f6d649; Open questions=e6c599c152bfadb8; Read models and downstream effects=57baa6e5cfddbda2; Scenarios=977f18b0b509cc72; Trigger and actor=0e494aa0e8d0c45f; UI / interaction design=1cb9984c2c8aae43; Verification notes=430e147a16a40029
+ratifiedHashBaseline: 2026-12-25
 version: 1
 ---
 # Slice: Authenticate

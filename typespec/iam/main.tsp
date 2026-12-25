@@ -41,9 +41,9 @@ model HouseholdCollectionResponse {
 }
 
 @route("/v1")
-interface HttpCommands extends IAM.Commands {
+interface HttpHouseholds extends IAM.Household {
   /**
-   * EM mapping: iam / create-initial-household / Commands.createInitialHousehold.
+   * EM mapping: iam / create-initial-household / Household.createInitialHousehold.
    * The authenticated principal supplies userId; the HTTP body supplies name.
    */
   @route("/households")
@@ -58,22 +58,22 @@ interface HttpCommands extends IAM.Commands {
     @body
     household: CurrentHousehold;
   };
-}
 
-// This is a transport projection rather than a one-to-one publication of the
-// generated Views interface: its household view is exposed as a collection
-// and its user view is scoped to the authenticated principal.
-@route("/v1")
-interface HttpViews extends IAM.Views {
-  /** EM mapping: iam / view-current-user / Views.getCurrentUser. */
-  @route("/users/me")
-  @get
-  op getCurrentUser(): CurrentUser;
-
-  /** EM mapping: iam / view-current-household / Views.getCurrentHousehold. */
+  /** EM mapping: iam / view-current-household / Household.getCurrentHousehold. */
   @route("/households")
   @get
   op getCurrentHousehold(): HouseholdCollectionResponse;
+}
+
+// These are transport projections rather than one-to-one publications of the
+// generated resource interfaces: the household view is exposed as a collection
+// and the user view is scoped to the authenticated principal.
+@route("/v1")
+interface HttpUsers extends IAM.User {
+  /** EM mapping: iam / view-current-user / User.getCurrentUser. */
+  @route("/users/me")
+  @get
+  op getCurrentUser(): CurrentUser;
 }
 
 /**

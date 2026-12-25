@@ -8,52 +8,6 @@ namespace IAM {
   /**
    * Consumers tolerate unknown fields; additive changes do not break them.
    */
-  model UserAccountCreated {
-    /** system-assigned — not supplied by the triggering command */
-    id: Uuid;
-    provider: string;
-    providerSubject: string;
-    verifiedEmail: string;
-    displayName: string;
-    /** system-assigned — not supplied by the triggering command */
-    createdAt: utcDateTime;
-    authenticationRequestId: string;
-  }
-
-  /**
-   * Consumers tolerate unknown fields; additive changes do not break them.
-   */
-  model UserAuthenticated {
-    /** system-assigned — not supplied by the triggering command */
-    id: Uuid;
-    provider: string;
-    /** system-assigned — not supplied by the triggering command */
-    authenticatedAt: utcDateTime;
-    authenticationRequestId: string;
-  }
-
-  /**
-   * Consumers tolerate unknown fields; additive changes do not break them.
-   */
-  model HouseholdCreated {
-    /** system-assigned — not supplied by the triggering command */
-    id: Uuid;
-    name: string;
-    /** system-assigned — not supplied by the triggering command */
-    rootManagerId: Uuid;
-    /** system-assigned — not supplied by the triggering command */
-    createdAt: utcDateTime;
-  }
-
-  interface Events {
-    op onUserAccountCreated(payload: UserAccountCreated): void;
-    op onUserAuthenticated(payload: UserAuthenticated): void;
-    op onHouseholdCreated(payload: HouseholdCreated): void;
-  }
-
-  /**
-   * Consumers tolerate unknown fields; additive changes do not break them.
-   */
   model CurrentUser {
     id: Uuid;
     provider: string;
@@ -70,11 +24,6 @@ namespace IAM {
     role: string;
   }
 
-  interface Views {
-    op getCurrentUser(): CurrentUser;
-    op getCurrentHousehold(): CurrentHousehold;
-  }
-
   /**
    * Consumers tolerate unknown fields; additive changes do not break them.
    */
@@ -84,7 +33,12 @@ namespace IAM {
     name: string;
   }
 
-  interface Commands {
+  interface User {
+    op getCurrentUser(): CurrentUser;
+  }
+
+  interface Household {
     op createInitialHousehold(payload: CreateInitialHousehold): void;
+    op getCurrentHousehold(): CurrentHousehold;
   }
 }
