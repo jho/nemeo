@@ -22,10 +22,10 @@ slice "Receive Provider Records" {
 
 slice "Prepare Provider Record Import" {
   view Records To Import from "Provider Record Received", "Account Imported"
-  processor Transaction Importer
 }
 
 slice "Import Provider Transaction" {
+  processor Transaction Importer from "Records To Import"
   command Import Provider Transaction
   event Transaction Imported @Transaction public
 }
@@ -44,12 +44,12 @@ slice "Show Selected Budget Accounts" {
 
 slice "Reconcile Account Balances" {
   view Balance Reconciliation Worklist from "Account Imported"
-  processor Balance Reconciler
 }
 arrow Balance Reconciler -> Record Opening Balance
 
 slice "Record Opening Balance" {
   ui Account Reconciliation Screen @User
+  processor Balance Reconciler from "Balance Reconciliation Worklist"
   command Record Opening Balance
   event Opening Balance Recorded @Account
 }

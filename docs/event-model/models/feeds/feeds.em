@@ -13,10 +13,10 @@ slice "Connect SimpleFIN" {
 
 slice "Prepare Provider Account Discovery" {
   view Provider Account Discovery Pending from "SimpleFIN Connection Established"
-  translation Provider Account Discovery from "Provider Account Discovery Pending"
 }
 
 slice "Discover Provider Account" {
+  translation Provider Account Discovery from "Provider Account Discovery Pending"
   command Discover Provider Account
   event Provider Account Discovered @Connection public
 }
@@ -51,10 +51,10 @@ slice "Receive Provider Sync Failure" {
 
 slice "Normalize Provider Data" {
   view Provider Data Pending Normalization from "Provider Data Received"
-  translation Provider Data Normalizer from "Provider Data Pending Normalization"
 }
 
 slice "Record Normalized Provider Record" {
+  translation Provider Data Normalizer from "Provider Data Pending Normalization"
   command Record Normalized Provider Record
   event Provider Record Normalized @SyncRun public
 }
@@ -62,10 +62,10 @@ arrow Provider Data Normalizer -> Record Normalized Provider Record
 
 slice "Schedule Recurring Sync" {
   view Due Connections from "Provider Sync Started"
-  processor Recurring Sync Scheduler
 }
 
 slice "Start Scheduled Provider Sync" {
+  processor Recurring Sync Scheduler from "Due Connections"
   command Start Scheduled Provider Sync
   event Scheduled Provider Sync Started @SyncRun
 }
@@ -73,10 +73,10 @@ arrow Recurring Sync Scheduler -> Start Scheduled Provider Sync
 
 slice "Retry Failed Sync" {
   view Failed Syncs from "Provider Sync Failed"
-  processor Sync Retry Automation
 }
 
 slice "Retry Provider Sync" {
+  processor Sync Retry Automation from "Failed Syncs"
   command Retry Provider Sync
   event Provider Sync Retry Started @SyncRun
 }

@@ -15,10 +15,10 @@ slice "Create Initial Budget" {
 
 slice "Prepare Category Initialization" {
   view Category Initialization Inputs from "Budget Created"
-  processor Category Taxonomy Initializer
 }
 
 slice "Create Category" {
+  processor Category Taxonomy Initializer from "Category Initialization Inputs"
   command Create Category
   event Category Created @Category
 }
@@ -26,10 +26,10 @@ arrow Category Taxonomy Initializer -> Create Category
 
 slice "Prepare Budget Category Membership" {
   view Categories To Add from "Category Created"
-  processor Budget Category Initializer
 }
 
 slice "Add Category To Budget" {
+  processor Budget Category Initializer from "Categories To Add"
   command Add Category To Budget
   event Category Added To Budget @Budget
 }
@@ -37,10 +37,10 @@ arrow Budget Category Initializer -> Add Category To Budget
 
 slice "Prepare Category Targets" {
   view Target Inference Inputs from "Budget Created", "Category Added To Budget"
-  processor Target Inference Automation
 }
 
 slice "Propose Category Target" {
+  processor Target Inference Automation from "Target Inference Inputs"
   command Propose Category Target
   event Category Target Proposed @Category
 }
@@ -87,10 +87,10 @@ slice "Show Recalculated Budget Progress" {
 
 slice "Prepare Pace Evaluation" {
   view Pace Evaluation Inputs from "Budget Progress Calculated"
-  processor Pace Evaluation Automation
 }
 
 slice "Evaluate Category Pace" {
+  processor Pace Evaluation Automation from "Pace Evaluation Inputs"
   command Record Category Pace Status
   event Category Pace Status Recorded @Category
 }
