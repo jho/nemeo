@@ -17,11 +17,13 @@ slice "Import Provider Account" {
 slice "Receive Provider Records" {
   translation Provider Record Intake consumes feeds:event.provider-record-normalized
   command Receive Provider Record
-  event Provider Record Received @Transaction
+  event Provider Record Received @Transaction {
+    accountId: uuid
+  }
 }
 
 slice "Prepare Provider Record Import" {
-  view Records To Import from "Provider Record Received", "Account Imported"
+  view Records To Import from "Provider Record Received"
 }
 
 slice "Import Provider Transaction" {
@@ -44,12 +46,11 @@ slice "Show Selected Budget Accounts" {
 
 slice "Reconcile Account Balances" {
   view Balance Reconciliation Worklist from "Account Imported"
+  ui Account Reconciliation Screen @User
 }
-arrow Balance Reconciler -> Record Opening Balance
 
 slice "Record Opening Balance" {
   ui Account Reconciliation Screen @User
-  processor Balance Reconciler from "Balance Reconciliation Worklist"
   command Record Opening Balance
   event Opening Balance Recorded @Account
 }

@@ -97,13 +97,14 @@ slice "Evaluate Category Pace" {
 arrow Pace Evaluation Automation -> Record Category Pace Status
 
 slice "Show Monthly Dashboard" {
-  view Monthly Budget Dashboard from "Budget Progress Calculated", "Category Pace Status Recorded"
+  view Monthly Budget Dashboard from "Budget Progress Calculated"
   ui Budget Dashboard Screen @User
 }
 
 slice "Show Pace Warnings" {
   view Current Pace Warnings from "Category Pace Status Recorded"
-  ui Pace Warning Panel @User
+  ui Budget Dashboard Screen @User
+  ui Family Progress Screen @HouseholdViewer
 }
 
 slice "Dismiss Pace Warning" {
@@ -141,11 +142,16 @@ slice "Show Automation State" {
 }
 
 slice "Read Budget Through MCP" {
-  view MCP Budget Data from "Budget Progress Calculated", "Category Pace Status Recorded"
+  view MCP Budget Data from "Budget Progress Calculated"
+  ui MCP Budget Query @Agent
+}
+
+slice "Read Pace Warnings Through MCP" {
+  view MCP Pace Warnings from "Category Pace Status Recorded"
   ui MCP Budget Query @Agent
 }
 
 slice "View Household Dashboard" {
-  view Shared Budget Dashboard from "Budget Progress Calculated", "Category Pace Status Recorded"
+  view Shared Budget Dashboard from "Budget Progress Calculated"
   ui Family Progress Screen @HouseholdViewer
 }

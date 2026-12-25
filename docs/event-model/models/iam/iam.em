@@ -17,7 +17,7 @@ slice "Sign Up" {
     authenticationRequestId: string
   } note "slices/sign-up.md"
   invariant INV-SIGN-1 "A provider and provider subject pair maps to at most one user account"
-  event User Account Created @User public {
+  event User Account Created @User {
     id: uuid assigned
     provider: string
     providerSubject: string
@@ -36,7 +36,7 @@ slice "Authenticate" {
     authenticationRequestId: string
   } note "slices/authenticate.md"
   invariant INV-AUTH-1 "Authentication requires an existing exact provider and provider subject mapping"
-  event User Authenticated @User public {
+  event User Authenticated @User {
     id: uuid assigned
     provider: string
     authenticatedAt: datetime assigned
@@ -62,7 +62,7 @@ slice "Create Initial Household" {
     name: string
   } note "slices/create-initial-household.md"
   invariant INV-HH-1 "A user cannot create a second household in MVP"
-  event Household Created @Household public {
+  event Household Created @Household {
     id: uuid assigned
     name: string
     rootManagerId: uuid assigned
