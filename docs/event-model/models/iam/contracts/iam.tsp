@@ -24,11 +24,6 @@ namespace IAM {
     role: string;
   }
 
-  interface Views {
-    op getCurrentUser(): CurrentUser;
-    op getCurrentHousehold(): CurrentHousehold;
-  }
-
   /**
    * Consumers tolerate unknown fields; additive changes do not break them.
    */
@@ -38,7 +33,12 @@ namespace IAM {
     name: string;
   }
 
-  interface Commands {
+  interface User {
+    op getCurrentUser(): CurrentUser;
+  }
+
+  interface Household {
     op createInitialHousehold(payload: CreateInitialHousehold): void;
+    op getCurrentHousehold(): CurrentHousehold;
   }
 }

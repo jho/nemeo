@@ -1,4 +1,4 @@
-model "Ledger" owner "@jho"
+model "Ledger" owner "@jho" api per-resource
 
 persona User
 persona HouseholdViewer

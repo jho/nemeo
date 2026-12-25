@@ -1,4 +1,4 @@
-model "Feeds" owner "@jho"
+model "Feeds" owner "@jho" api per-resource
 
 persona User
 
