@@ -1,4 +1,4 @@
-model "Budgeting"
+model "Budgeting" owner "@jho"
 
 persona User
 persona HouseholdViewer

@@ -1,4 +1,4 @@
-model "Ledger"
+model "Ledger" owner "@jho"
 
 persona User
 persona HouseholdViewer

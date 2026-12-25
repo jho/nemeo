@@ -1,4 +1,4 @@
-model "Feeds"
+model "Feeds" owner "@jho"
 
 persona User
 
