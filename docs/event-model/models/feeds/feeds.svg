@@ -5,13 +5,13 @@
  -->
 <!-- Title: EventModel Pages: 1 -->
 <svg width="2957pt" height="536pt"
- viewBox="0 0 2957 536" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><marker id="em-arrow-3C4043" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#3C4043"/></marker><marker id="em-arrow-2B6CB0" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#2B6CB0"/></marker><marker id="em-arrow-2F855A" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#2F855A"/></marker><marker id="em-arrow-5F6368" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#5F6368"/></marker><marker id="em-arrow-B7791F" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#B7791F"/></marker></defs><metadata id="em-slices">{"slices":[{"index":0,"name":"Connect SimpleFIN","x0":105.26,"x1":249.26,"docHtml":null},{"index":1,"name":"Prepare Provider Account Discovery","x0":274.26,"x1":418.26,"docHtml":null},{"index":2,"name":"Discover Provider Account","x0":443.26,"x1":587.26,"docHtml":null},{"index":3,"name":"Show Discovered Accounts","x0":612.26,"x1":756.26,"docHtml":null},{"index":4,"name":"Start Provider Sync","x0":781.26,"x1":925.26,"docHtml":null},{"index":5,"name":"Request SimpleFIN Data","x0":950.26,"x1":1094.26,"docHtml":null},{"index":6,"name":"Receive Provider Data","x0":1119.26,"x1":1263.26,"docHtml":null},{"index":7,"name":"Receive Provider Sync Failure","x0":1288.26,"x1":1432.26,"docHtml":null},{"index":8,"name":"Normalize Provider Data","x0":1457.26,"x1":1601.26,"docHtml":null},{"index":9,"name":"Record Normalized Provider Record","x0":1626.26,"x1":1770.26,"docHtml":null},{"index":10,"name":"Schedule Recurring Sync","x0":1795.26,"x1":1939.26,"docHtml":null},{"index":11,"name":"Start Scheduled Provider Sync","x0":1964.26,"x1":2108.26,"docHtml":null},{"index":12,"name":"Retry Failed Sync","x0":2133.26,"x1":2277.26,"docHtml":null},{"index":13,"name":"Retry Provider Sync","x0":2302.26,"x1":2446.26,"docHtml":null},{"index":14,"name":"Request Manual Sync","x0":2471.26,"x1":2615.26,"docHtml":null},{"index":15,"name":"Review Sync Status","x0":2640.26,"x1":2784.26,"docHtml":null},{"index":16,"name":"Show Manual Sync Status","x0":2809.26,"x1":2953.26,"docHtml":null}],"rowLabels":{"x0":-11.740000000000002,"x1":96.25999999999999}}</metadata><style>.em-slice-dim{opacity:.15;transition:opacity .15s ease}</style>
+ viewBox="0 0 2957 536" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><marker id="em-arrow-3C4043" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#3C4043"/></marker><marker id="em-arrow-2B6CB0" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#2B6CB0"/></marker><marker id="em-arrow-5F6368" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#5F6368"/></marker><marker id="em-arrow-2F855A" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#2F855A"/></marker><marker id="em-arrow-B7791F" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#B7791F"/></marker></defs><metadata id="em-slices">{"slices":[{"index":0,"name":"Connect SimpleFIN","x0":105.26,"x1":249.26,"docHtml":null},{"index":1,"name":"Prepare Provider Account Discovery","x0":274.26,"x1":418.26,"docHtml":null},{"index":2,"name":"Discover Provider Account","x0":443.26,"x1":587.26,"docHtml":null},{"index":3,"name":"Show Discovered Accounts","x0":612.26,"x1":756.26,"docHtml":null},{"index":4,"name":"Start Provider Sync","x0":781.26,"x1":925.26,"docHtml":null},{"index":5,"name":"Request SimpleFIN Data","x0":950.26,"x1":1094.26,"docHtml":null},{"index":6,"name":"Receive Provider Data","x0":1119.26,"x1":1263.26,"docHtml":null},{"index":7,"name":"Receive Provider Sync Failure","x0":1288.26,"x1":1432.26,"docHtml":null},{"index":8,"name":"Normalize Provider Data","x0":1457.26,"x1":1601.26,"docHtml":null},{"index":9,"name":"Record Normalized Provider Record","x0":1626.26,"x1":1770.26,"docHtml":null},{"index":10,"name":"Schedule Recurring Sync","x0":1795.26,"x1":1939.26,"docHtml":null},{"index":11,"name":"Start Scheduled Provider Sync","x0":1964.26,"x1":2108.26,"docHtml":null},{"index":12,"name":"Retry Failed Sync","x0":2133.26,"x1":2277.26,"docHtml":null},{"index":13,"name":"Retry Provider Sync","x0":2302.26,"x1":2446.26,"docHtml":null},{"index":14,"name":"Request Manual Sync","x0":2471.26,"x1":2615.26,"docHtml":null},{"index":15,"name":"Review Sync Status","x0":2640.26,"x1":2784.26,"docHtml":null},{"index":16,"name":"Show Manual Sync Status","x0":2809.26,"x1":2953.26,"docHtml":null}],"rowLabels":{"x0":-11.740000000000002,"x1":96.25999999999999}}</metadata><style>.em-slice-dim{opacity:.15;transition:opacity .15s ease}</style>
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 511.9)">
 <title>EventModel</title>
 <polygon fill="white" stroke="none" points="-4,4 -4,-511.9 2953.26,-511.9 2953.26,4 -4,4"/>
 <text xml:space="preserve" text-anchor="middle" x="1474.63" y="-487.7" font-family="Helvetica,sans-Serif" font-size="18.00">Feeds</text>
 <!-- __row_0 -->
-<g class="em-edges"><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M173.26,-262.79 L173.26,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M173.26,-171.71 L173.26,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M342.26,-223.31 L342.26,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M511.26,-171.71 L511.26,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M680.26,-223.31 L680.26,-262.79" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M849.26,-262.79 L849.26,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M849.26,-171.71 L849.26,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1187.26,-171.71 L1187.26,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M1187.26,-350.38 L1187.26,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1356.26,-171.71 L1356.26,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M1356.26,-350.38 L1356.26,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M1525.26,-223.31 L1525.26,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1694.26,-171.71 L1694.26,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M1863.26,-223.31 L1863.26,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M2032.26,-171.71 L2032.26,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2201.26,-223.31 L2201.26,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M2370.26,-171.71 L2370.26,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M2539.26,-262.79 L2539.26,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M2539.26,-171.71 L2539.26,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2708.26,-223.31 L2708.26,-262.79" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2877.26,-223.31 L2877.26,-262.79" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M173.26,-135.71 C173.26,-188.27 342.26,-119.15 342.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M511.26,-135.71 C511.26,-188.27 680.26,-119.15 680.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M849.26,-44.64 C849.26,-134.64 1018.26,-81.71 1018.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M1018.26,-223.31 C1018.26,-313.31 1187.26,-260.38 1187.26,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M1018.26,-223.31 C1018.26,-313.31 1356.26,-260.38 1356.26,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1187.26,-44.64 C1187.26,-134.64 1525.26,-81.71 1525.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M849.26,-44.64 C849.26,-134.64 1863.26,-81.71 1863.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1356.26,-44.64 C1356.26,-134.64 2201.26,-81.71 2201.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M849.26,-44.64 C849.26,-108.18 2708.26,-108.18 2708.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2032.26,-44.64 C2032.26,-132.94 2708.26,-132.94 2708.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2370.26,0 C2370.26,14 2708.26,14 2708.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1356.26,-44.64 C1356.26,-116.43 2708.26,-116.43 2708.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2539.26,-135.71 C2539.26,-188.27 2708.26,-119.15 2708.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2539.26,-135.71 C2539.26,-188.27 2877.26,-119.15 2877.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M342.26,-350.38 C342.26,-260.38 511.26,-313.31 511.26,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M1525.26,-350.38 C1525.26,-260.38 1694.26,-313.31 1694.26,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M1863.26,-350.38 C1863.26,-260.38 2032.26,-313.31 2032.26,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M2201.26,-350.38 C2201.26,-260.38 2370.26,-313.31 2370.26,-223.31" marker-end="url(#em-arrow-5F6368)"/></g><g id="node1" class="node">
+<g class="em-edges"><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M173.26,-262.79 L173.26,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M173.26,-171.71 L173.26,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M511.26,-171.71 L511.26,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M511.26,-350.38 L511.26,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M680.26,-223.31 L680.26,-262.79" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M849.26,-262.79 L849.26,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M849.26,-171.71 L849.26,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1187.26,-171.71 L1187.26,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M1187.26,-350.38 L1187.26,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1356.26,-171.71 L1356.26,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M1356.26,-350.38 L1356.26,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1694.26,-171.71 L1694.26,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M1694.26,-350.38 L1694.26,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M2032.26,-171.71 L2032.26,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M2032.26,-350.38 L2032.26,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M2370.26,-171.71 L2370.26,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M2370.26,-350.38 L2370.26,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M2539.26,-262.79 L2539.26,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M2539.26,-171.71 L2539.26,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2708.26,-223.31 L2708.26,-262.79" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2877.26,-223.31 L2877.26,-262.79" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M173.26,-135.71 C173.26,-188.27 342.26,-119.15 342.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M342.26,-223.31 C342.26,-313.31 511.26,-260.38 511.26,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M511.26,-135.71 C511.26,-188.27 680.26,-119.15 680.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M849.26,-44.64 C849.26,-134.64 1018.26,-81.71 1018.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M1018.26,-223.31 C1018.26,-313.31 1187.26,-260.38 1187.26,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M1018.26,-223.31 C1018.26,-313.31 1356.26,-260.38 1356.26,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1187.26,-44.64 C1187.26,-134.64 1525.26,-81.71 1525.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M1525.26,-223.31 C1525.26,-313.31 1694.26,-260.38 1694.26,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M849.26,-44.64 C849.26,-134.64 1863.26,-81.71 1863.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M1863.26,-223.31 C1863.26,-313.31 2032.26,-260.38 2032.26,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1356.26,-44.64 C1356.26,-134.64 2201.26,-81.71 2201.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2201.26,-223.31 C2201.26,-313.31 2370.26,-260.38 2370.26,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M849.26,-44.64 C849.26,-108.18 2708.26,-108.18 2708.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2032.26,-44.64 C2032.26,-132.94 2708.26,-132.94 2708.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2370.26,0 C2370.26,14 2708.26,14 2708.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1356.26,-44.64 C1356.26,-116.43 2708.26,-116.43 2708.26,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2539.26,-135.71 C2539.26,-188.27 2708.26,-119.15 2708.26,-171.71" marker-end="url(#em-arrow-B7791F)"/></g><g id="node1" class="node">
 <title>__row_0</title>
 </g>
 <!-- __row_1 -->
@@ -81,7 +81,7 @@
 <!-- __row_5&#45;&gt;__ph_5_0 -->
 <!-- __hdr_1 -->
 <g id="node8" class="node">
-<title>Prepare Provider Account Discovery — Translation · no doc yet</title>
+<title>Prepare Provider Account Discovery — State View · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="414.26,-476.86 270.26,-476.86 270.26,-443.74 414.26,-443.74 414.26,-476.86"/>
 <text xml:space="preserve" text-anchor="middle" x="342.26" y="-463.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Prepare Provider</text>
 <text xml:space="preserve" text-anchor="middle" x="342.26" y="-451.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Account Discovery</text>
@@ -90,20 +90,14 @@
 <!-- __hdr_0&#45;&gt;__ph_1_0 -->
 <!-- __hdr_2 -->
 <g id="node9" class="node">
-<title>Discover Provider Account — State Change · no doc yet</title>
+<title>Discover Provider Account — Translation · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="583.26,-476.86 439.26,-476.86 439.26,-443.74 583.26,-443.74 583.26,-476.86"/>
 <text xml:space="preserve" text-anchor="middle" x="511.26" y="-463.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Discover Provider</text>
 <text xml:space="preserve" text-anchor="middle" x="511.26" y="-451.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Account</text>
 </g>
 <!-- __hdr_1&#45;&gt;__hdr_2 -->
-<!-- provider_account_discovery -->
-<g data-slice="1" id="node25" class="node">
-<title>provider_account_discovery</title>
-<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M402.26,-395.02C402.26,-395.02 282.26,-395.02 282.26,-395.02 276.26,-395.02 270.26,-389.02 270.26,-383.02 270.26,-383.02 270.26,-362.38 270.26,-362.38 270.26,-356.38 276.26,-350.38 282.26,-350.38 282.26,-350.38 402.26,-350.38 402.26,-350.38 408.26,-350.38 414.26,-356.38 414.26,-362.38 414.26,-362.38 414.26,-383.02 414.26,-383.02 414.26,-389.02 408.26,-395.02 402.26,-395.02"/>
-<text xml:space="preserve" text-anchor="middle" x="342.26" y="-376" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Provider Account</text>
-<text xml:space="preserve" text-anchor="middle" x="342.26" y="-362.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Discovery</text>
-</g>
-<!-- __hdr_1&#45;&gt;provider_account_discovery -->
+<!-- __ph_1_1 -->
+<!-- __hdr_1&#45;&gt;__ph_1_1 -->
 <!-- __hdr_3 -->
 <g id="node10" class="node">
 <title>Show Discovered Accounts — State View · no doc yet</title>
@@ -112,8 +106,14 @@
 <text xml:space="preserve" text-anchor="middle" x="680.26" y="-451.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Accounts</text>
 </g>
 <!-- __hdr_2&#45;&gt;__hdr_3 -->
-<!-- __ph_1_2 -->
-<!-- __hdr_2&#45;&gt;__ph_1_2 -->
+<!-- provider_account_discovery -->
+<g data-slice="2" id="node26" class="node">
+<title>provider_account_discovery</title>
+<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M571.26,-395.02C571.26,-395.02 451.26,-395.02 451.26,-395.02 445.26,-395.02 439.26,-389.02 439.26,-383.02 439.26,-383.02 439.26,-362.38 439.26,-362.38 439.26,-356.38 445.26,-350.38 451.26,-350.38 451.26,-350.38 571.26,-350.38 571.26,-350.38 577.26,-350.38 583.26,-356.38 583.26,-362.38 583.26,-362.38 583.26,-383.02 583.26,-383.02 583.26,-389.02 577.26,-395.02 571.26,-395.02"/>
+<text xml:space="preserve" text-anchor="middle" x="511.26" y="-376" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Provider Account</text>
+<text xml:space="preserve" text-anchor="middle" x="511.26" y="-362.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Discovery</text>
+</g>
+<!-- __hdr_2&#45;&gt;provider_account_discovery -->
 <!-- __hdr_4 -->
 <g id="node11" class="node">
 <title>Start Provider Sync — State Change · no doc yet</title>
@@ -161,7 +161,7 @@
 <!-- __hdr_6&#45;&gt;simplefin_data_adapter -->
 <!-- __hdr_8 -->
 <g id="node15" class="node">
-<title>Normalize Provider Data — Translation · no doc yet</title>
+<title>Normalize Provider Data — State View · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="1597.26,-476.86 1453.26,-476.86 1453.26,-443.74 1597.26,-443.74 1597.26,-476.86"/>
 <text xml:space="preserve" text-anchor="middle" x="1525.26" y="-463.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Normalize Provider</text>
 <text xml:space="preserve" text-anchor="middle" x="1525.26" y="-451.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Data</text>
@@ -177,70 +177,64 @@
 <!-- __hdr_7&#45;&gt;simplefin_failure_adapter -->
 <!-- __hdr_9 -->
 <g id="node16" class="node">
-<title>Record Normalized Provider Record — State Change · no doc yet</title>
+<title>Record Normalized Provider Record — Translation · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="1766.26,-476.86 1622.26,-476.86 1622.26,-443.74 1766.26,-443.74 1766.26,-476.86"/>
 <text xml:space="preserve" text-anchor="middle" x="1694.26" y="-463.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Record Normalized</text>
 <text xml:space="preserve" text-anchor="middle" x="1694.26" y="-451.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Provider Record</text>
 </g>
 <!-- __hdr_8&#45;&gt;__hdr_9 -->
-<!-- provider_data_normalizer -->
-<g data-slice="8" id="node32" class="node">
-<title>provider_data_normalizer</title>
-<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M1585.26,-395.02C1585.26,-395.02 1465.26,-395.02 1465.26,-395.02 1459.26,-395.02 1453.26,-389.02 1453.26,-383.02 1453.26,-383.02 1453.26,-362.38 1453.26,-362.38 1453.26,-356.38 1459.26,-350.38 1465.26,-350.38 1465.26,-350.38 1585.26,-350.38 1585.26,-350.38 1591.26,-350.38 1597.26,-356.38 1597.26,-362.38 1597.26,-362.38 1597.26,-383.02 1597.26,-383.02 1597.26,-389.02 1591.26,-395.02 1585.26,-395.02"/>
-<text xml:space="preserve" text-anchor="middle" x="1525.26" y="-376" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Provider Data</text>
-<text xml:space="preserve" text-anchor="middle" x="1525.26" y="-362.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Normalizer</text>
-</g>
-<!-- __hdr_8&#45;&gt;provider_data_normalizer -->
+<!-- __ph_1_8 -->
+<!-- __hdr_8&#45;&gt;__ph_1_8 -->
 <!-- __hdr_10 -->
 <g id="node17" class="node">
-<title>Schedule Recurring Sync — Automation · no doc yet</title>
+<title>Schedule Recurring Sync — State View · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="1935.26,-476.86 1791.26,-476.86 1791.26,-443.74 1935.26,-443.74 1935.26,-476.86"/>
 <text xml:space="preserve" text-anchor="middle" x="1863.26" y="-463.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Schedule Recurring</text>
 <text xml:space="preserve" text-anchor="middle" x="1863.26" y="-451.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Sync</text>
 </g>
 <!-- __hdr_9&#45;&gt;__hdr_10 -->
-<!-- __ph_1_9 -->
-<!-- __hdr_9&#45;&gt;__ph_1_9 -->
+<!-- provider_data_normalizer -->
+<g data-slice="9" id="node33" class="node">
+<title>provider_data_normalizer</title>
+<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M1754.26,-395.02C1754.26,-395.02 1634.26,-395.02 1634.26,-395.02 1628.26,-395.02 1622.26,-389.02 1622.26,-383.02 1622.26,-383.02 1622.26,-362.38 1622.26,-362.38 1622.26,-356.38 1628.26,-350.38 1634.26,-350.38 1634.26,-350.38 1754.26,-350.38 1754.26,-350.38 1760.26,-350.38 1766.26,-356.38 1766.26,-362.38 1766.26,-362.38 1766.26,-383.02 1766.26,-383.02 1766.26,-389.02 1760.26,-395.02 1754.26,-395.02"/>
+<text xml:space="preserve" text-anchor="middle" x="1694.26" y="-376" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Provider Data</text>
+<text xml:space="preserve" text-anchor="middle" x="1694.26" y="-362.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Normalizer</text>
+</g>
+<!-- __hdr_9&#45;&gt;provider_data_normalizer -->
 <!-- __hdr_11 -->
 <g id="node18" class="node">
-<title>Start Scheduled Provider Sync — State Change · no doc yet</title>
+<title>Start Scheduled Provider Sync — Automation · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="2104.26,-476.86 1960.26,-476.86 1960.26,-443.74 2104.26,-443.74 2104.26,-476.86"/>
 <text xml:space="preserve" text-anchor="middle" x="2032.26" y="-463.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Start Scheduled</text>
 <text xml:space="preserve" text-anchor="middle" x="2032.26" y="-451.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Provider Sync</text>
 </g>
 <!-- __hdr_10&#45;&gt;__hdr_11 -->
-<!-- recurring_sync_scheduler -->
-<g data-slice="10" id="node34" class="node">
-<title>recurring_sync_scheduler</title>
-<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M1923.26,-395.02C1923.26,-395.02 1803.26,-395.02 1803.26,-395.02 1797.26,-395.02 1791.26,-389.02 1791.26,-383.02 1791.26,-383.02 1791.26,-362.38 1791.26,-362.38 1791.26,-356.38 1797.26,-350.38 1803.26,-350.38 1803.26,-350.38 1923.26,-350.38 1923.26,-350.38 1929.26,-350.38 1935.26,-356.38 1935.26,-362.38 1935.26,-362.38 1935.26,-383.02 1935.26,-383.02 1935.26,-389.02 1929.26,-395.02 1923.26,-395.02"/>
-<text xml:space="preserve" text-anchor="middle" x="1863.26" y="-376" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Recurring Sync</text>
-<text xml:space="preserve" text-anchor="middle" x="1863.26" y="-362.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Scheduler</text>
-</g>
-<!-- __hdr_10&#45;&gt;recurring_sync_scheduler -->
+<!-- __ph_1_10 -->
+<!-- __hdr_10&#45;&gt;__ph_1_10 -->
 <!-- __hdr_12 -->
 <g id="node19" class="node">
-<title>Retry Failed Sync — Automation · no doc yet</title>
+<title>Retry Failed Sync — State View · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="2273.26,-476.86 2129.26,-476.86 2129.26,-443.74 2273.26,-443.74 2273.26,-476.86"/>
 <text xml:space="preserve" text-anchor="middle" x="2201.26" y="-457.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Retry Failed Sync</text>
 </g>
 <!-- __hdr_11&#45;&gt;__hdr_12 -->
-<!-- __ph_1_11 -->
-<!-- __hdr_11&#45;&gt;__ph_1_11 -->
+<!-- recurring_sync_scheduler -->
+<g data-slice="11" id="node35" class="node">
+<title>recurring_sync_scheduler</title>
+<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M2092.26,-395.02C2092.26,-395.02 1972.26,-395.02 1972.26,-395.02 1966.26,-395.02 1960.26,-389.02 1960.26,-383.02 1960.26,-383.02 1960.26,-362.38 1960.26,-362.38 1960.26,-356.38 1966.26,-350.38 1972.26,-350.38 1972.26,-350.38 2092.26,-350.38 2092.26,-350.38 2098.26,-350.38 2104.26,-356.38 2104.26,-362.38 2104.26,-362.38 2104.26,-383.02 2104.26,-383.02 2104.26,-389.02 2098.26,-395.02 2092.26,-395.02"/>
+<text xml:space="preserve" text-anchor="middle" x="2032.26" y="-376" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Recurring Sync</text>
+<text xml:space="preserve" text-anchor="middle" x="2032.26" y="-362.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Scheduler</text>
+</g>
+<!-- __hdr_11&#45;&gt;recurring_sync_scheduler -->
 <!-- __hdr_13 -->
 <g id="node20" class="node">
-<title>Retry Provider Sync — State Change · no doc yet</title>
+<title>Retry Provider Sync — Automation · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="2442.26,-476.86 2298.26,-476.86 2298.26,-443.74 2442.26,-443.74 2442.26,-476.86"/>
 <text xml:space="preserve" text-anchor="middle" x="2370.26" y="-457.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Retry Provider Sync</text>
 </g>
 <!-- __hdr_12&#45;&gt;__hdr_13 -->
-<!-- sync_retry_automation -->
-<g data-slice="12" id="node36" class="node">
-<title>sync_retry_automation</title>
-<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M2261.26,-395.02C2261.26,-395.02 2141.26,-395.02 2141.26,-395.02 2135.26,-395.02 2129.26,-389.02 2129.26,-383.02 2129.26,-383.02 2129.26,-362.38 2129.26,-362.38 2129.26,-356.38 2135.26,-350.38 2141.26,-350.38 2141.26,-350.38 2261.26,-350.38 2261.26,-350.38 2267.26,-350.38 2273.26,-356.38 2273.26,-362.38 2273.26,-362.38 2273.26,-383.02 2273.26,-383.02 2273.26,-389.02 2267.26,-395.02 2261.26,-395.02"/>
-<text xml:space="preserve" text-anchor="middle" x="2201.26" y="-376" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Sync Retry</text>
-<text xml:space="preserve" text-anchor="middle" x="2201.26" y="-362.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Automation</text>
-</g>
-<!-- __hdr_12&#45;&gt;sync_retry_automation -->
+<!-- __ph_1_12 -->
+<!-- __hdr_12&#45;&gt;__ph_1_12 -->
 <!-- __hdr_14 -->
 <g id="node21" class="node">
 <title>Request Manual Sync — State Change · no doc yet</title>
@@ -248,8 +242,14 @@
 <text xml:space="preserve" text-anchor="middle" x="2539.26" y="-457.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Request Manual Sync</text>
 </g>
 <!-- __hdr_13&#45;&gt;__hdr_14 -->
-<!-- __ph_1_13 -->
-<!-- __hdr_13&#45;&gt;__ph_1_13 -->
+<!-- sync_retry_automation -->
+<g data-slice="13" id="node37" class="node">
+<title>sync_retry_automation</title>
+<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M2430.26,-395.02C2430.26,-395.02 2310.26,-395.02 2310.26,-395.02 2304.26,-395.02 2298.26,-389.02 2298.26,-383.02 2298.26,-383.02 2298.26,-362.38 2298.26,-362.38 2298.26,-356.38 2304.26,-350.38 2310.26,-350.38 2310.26,-350.38 2430.26,-350.38 2430.26,-350.38 2436.26,-350.38 2442.26,-356.38 2442.26,-362.38 2442.26,-362.38 2442.26,-383.02 2442.26,-383.02 2442.26,-389.02 2436.26,-395.02 2430.26,-395.02"/>
+<text xml:space="preserve" text-anchor="middle" x="2370.26" y="-376" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Sync Retry</text>
+<text xml:space="preserve" text-anchor="middle" x="2370.26" y="-362.8" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Automation</text>
+</g>
+<!-- __hdr_13&#45;&gt;sync_retry_automation -->
 <!-- __hdr_15 -->
 <g id="node22" class="node">
 <title>Review Sync Status — State View · no doc yet</title>
@@ -271,14 +271,14 @@
 <!-- __hdr_15&#45;&gt;__ph_1_15 -->
 <!-- __ph_1_16 -->
 <!-- __hdr_16&#45;&gt;__ph_1_16 -->
-<!-- __ph_1_0&#45;&gt;provider_account_discovery -->
+<!-- __ph_1_0&#45;&gt;__ph_1_1 -->
 <!-- __ph_1_0&#45;&gt;provider_connection_screen -->
-<!-- provider_account_discovery&#45;&gt;__ph_1_2 -->
+<!-- __ph_1_1&#45;&gt;provider_account_discovery -->
 <!-- __ph_2_1 -->
-<!-- provider_account_discovery&#45;&gt;__ph_2_1 -->
-<!-- __ph_1_2&#45;&gt;__ph_1_3 -->
+<!-- __ph_1_1&#45;&gt;__ph_2_1 -->
+<!-- provider_account_discovery&#45;&gt;__ph_1_3 -->
 <!-- __ph_2_2 -->
-<!-- __ph_1_2&#45;&gt;__ph_2_2 -->
+<!-- provider_account_discovery&#45;&gt;__ph_2_2 -->
 <!-- __ph_1_3&#45;&gt;__ph_1_4 -->
 <!-- account_selection_screen -->
 <g data-slice="3" id="node44" class="node">
@@ -303,27 +303,27 @@
 <!-- simplefin_data_adapter&#45;&gt;simplefin_failure_adapter -->
 <!-- __ph_2_6 -->
 <!-- simplefin_data_adapter&#45;&gt;__ph_2_6 -->
-<!-- simplefin_failure_adapter&#45;&gt;provider_data_normalizer -->
+<!-- simplefin_failure_adapter&#45;&gt;__ph_1_8 -->
 <!-- __ph_2_7 -->
 <!-- simplefin_failure_adapter&#45;&gt;__ph_2_7 -->
-<!-- provider_data_normalizer&#45;&gt;__ph_1_9 -->
+<!-- __ph_1_8&#45;&gt;provider_data_normalizer -->
 <!-- __ph_2_8 -->
-<!-- provider_data_normalizer&#45;&gt;__ph_2_8 -->
-<!-- __ph_1_9&#45;&gt;recurring_sync_scheduler -->
+<!-- __ph_1_8&#45;&gt;__ph_2_8 -->
+<!-- provider_data_normalizer&#45;&gt;__ph_1_10 -->
 <!-- __ph_2_9 -->
-<!-- __ph_1_9&#45;&gt;__ph_2_9 -->
-<!-- recurring_sync_scheduler&#45;&gt;__ph_1_11 -->
+<!-- provider_data_normalizer&#45;&gt;__ph_2_9 -->
+<!-- __ph_1_10&#45;&gt;recurring_sync_scheduler -->
 <!-- __ph_2_10 -->
-<!-- recurring_sync_scheduler&#45;&gt;__ph_2_10 -->
-<!-- __ph_1_11&#45;&gt;sync_retry_automation -->
+<!-- __ph_1_10&#45;&gt;__ph_2_10 -->
+<!-- recurring_sync_scheduler&#45;&gt;__ph_1_12 -->
 <!-- __ph_2_11 -->
-<!-- __ph_1_11&#45;&gt;__ph_2_11 -->
-<!-- sync_retry_automation&#45;&gt;__ph_1_13 -->
+<!-- recurring_sync_scheduler&#45;&gt;__ph_2_11 -->
+<!-- __ph_1_12&#45;&gt;sync_retry_automation -->
 <!-- __ph_2_12 -->
-<!-- sync_retry_automation&#45;&gt;__ph_2_12 -->
-<!-- __ph_1_13&#45;&gt;__ph_1_14 -->
+<!-- __ph_1_12&#45;&gt;__ph_2_12 -->
+<!-- sync_retry_automation&#45;&gt;__ph_1_14 -->
 <!-- __ph_2_13 -->
-<!-- __ph_1_13&#45;&gt;__ph_2_13 -->
+<!-- sync_retry_automation&#45;&gt;__ph_2_13 -->
 <!-- __ph_1_14&#45;&gt;__ph_1_15 -->
 <!-- connection_status_screen_2 -->
 <g data-slice="14" id="node55" class="node">

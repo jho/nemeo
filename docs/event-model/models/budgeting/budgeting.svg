@@ -5,13 +5,13 @@
  -->
 <!-- Title: EventModel Pages: 1 -->
 <svg width="4506pt" height="691pt"
- viewBox="0.00 0.00 4506.00 691.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><marker id="em-arrow-2B6CB0" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#2B6CB0"/></marker><marker id="em-arrow-5F6368" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#5F6368"/></marker><marker id="em-arrow-2F855A" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#2F855A"/></marker><marker id="em-arrow-3C4043" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#3C4043"/></marker><marker id="em-arrow-B7791F" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#B7791F"/></marker></defs><metadata id="em-slices">{"slices":[{"index":0,"name":"Create Initial Budget","x0":133.15,"x1":277.15,"docHtml":null},{"index":1,"name":"Prepare Category Initialization","x0":302.15,"x1":446.15,"docHtml":null},{"index":2,"name":"Create Category","x0":471.15,"x1":615.15,"docHtml":null},{"index":3,"name":"Prepare Budget Category Membership","x0":640.15,"x1":784.15,"docHtml":null},{"index":4,"name":"Add Category To Budget","x0":809.15,"x1":953.15,"docHtml":null},{"index":5,"name":"Prepare Category Targets","x0":978.15,"x1":1122.15,"docHtml":null},{"index":6,"name":"Propose Category Target","x0":1147.15,"x1":1291.15,"docHtml":null},{"index":7,"name":"Approve Category Target","x0":1316.15,"x1":1460.15,"docHtml":null},{"index":8,"name":"Adjust Category Target","x0":1485.15,"x1":1629.15,"docHtml":null},{"index":9,"name":"Show Category Targets","x0":1654.15,"x1":1798.15,"docHtml":null},{"index":10,"name":"Refresh Budget Activity","x0":1823.15,"x1":1967.15,"docHtml":null},{"index":11,"name":"Review Setup Exceptions","x0":1992.15,"x1":2136.15,"docHtml":null},{"index":12,"name":"Recalculate After Category Edit","x0":2161.15,"x1":2305.15,"docHtml":null},{"index":13,"name":"Show Recalculated Budget Progress","x0":2330.15,"x1":2474.15,"docHtml":null},{"index":14,"name":"Prepare Pace Evaluation","x0":2499.15,"x1":2643.15,"docHtml":null},{"index":15,"name":"Evaluate Category Pace","x0":2668.15,"x1":2812.15,"docHtml":null},{"index":16,"name":"Show Monthly Dashboard","x0":2837.15,"x1":2981.15,"docHtml":null},{"index":17,"name":"Show Pace Warnings","x0":3006.15,"x1":3150.15,"docHtml":null},{"index":18,"name":"Dismiss Pace Warning","x0":3175.15,"x1":3319.15,"docHtml":null},{"index":19,"name":"Snooze Pace Warning","x0":3344.15,"x1":3488.15,"docHtml":null},{"index":20,"name":"Show Pace Warning State","x0":3513.15,"x1":3657.15,"docHtml":null},{"index":21,"name":"Pause Budget Automation","x0":3682.15,"x1":3826.15,"docHtml":null},{"index":22,"name":"Resume Budget Automation","x0":3851.15,"x1":3995.15,"docHtml":null},{"index":23,"name":"Show Automation State","x0":4020.15,"x1":4164.15,"docHtml":null},{"index":24,"name":"Read Budget Through MCP","x0":4189.15,"x1":4333.15,"docHtml":null},{"index":25,"name":"View Household Dashboard","x0":4358.15,"x1":4502.15,"docHtml":null}],"rowLabels":{"x0":-22.85,"x1":135.15}}</metadata><style>.em-slice-dim{opacity:.15;transition:opacity .15s ease}</style>
+ viewBox="0.00 0.00 4506.00 691.00" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><marker id="em-arrow-2B6CB0" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#2B6CB0"/></marker><marker id="em-arrow-5F6368" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#5F6368"/></marker><marker id="em-arrow-3C4043" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#3C4043"/></marker><marker id="em-arrow-2F855A" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#2F855A"/></marker><marker id="em-arrow-B7791F" markerWidth="9" markerHeight="9" refX="6.5" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L7,3 L0,6 Z" fill="#B7791F"/></marker></defs><metadata id="em-slices">{"slices":[{"index":0,"name":"Create Initial Budget","x0":133.15,"x1":277.15,"docHtml":null},{"index":1,"name":"Prepare Category Initialization","x0":302.15,"x1":446.15,"docHtml":null},{"index":2,"name":"Create Category","x0":471.15,"x1":615.15,"docHtml":null},{"index":3,"name":"Prepare Budget Category Membership","x0":640.15,"x1":784.15,"docHtml":null},{"index":4,"name":"Add Category To Budget","x0":809.15,"x1":953.15,"docHtml":null},{"index":5,"name":"Prepare Category Targets","x0":978.15,"x1":1122.15,"docHtml":null},{"index":6,"name":"Propose Category Target","x0":1147.15,"x1":1291.15,"docHtml":null},{"index":7,"name":"Approve Category Target","x0":1316.15,"x1":1460.15,"docHtml":null},{"index":8,"name":"Adjust Category Target","x0":1485.15,"x1":1629.15,"docHtml":null},{"index":9,"name":"Show Category Targets","x0":1654.15,"x1":1798.15,"docHtml":null},{"index":10,"name":"Refresh Budget Activity","x0":1823.15,"x1":1967.15,"docHtml":null},{"index":11,"name":"Review Setup Exceptions","x0":1992.15,"x1":2136.15,"docHtml":null},{"index":12,"name":"Recalculate After Category Edit","x0":2161.15,"x1":2305.15,"docHtml":null},{"index":13,"name":"Show Recalculated Budget Progress","x0":2330.15,"x1":2474.15,"docHtml":null},{"index":14,"name":"Prepare Pace Evaluation","x0":2499.15,"x1":2643.15,"docHtml":null},{"index":15,"name":"Evaluate Category Pace","x0":2668.15,"x1":2812.15,"docHtml":null},{"index":16,"name":"Show Monthly Dashboard","x0":2837.15,"x1":2981.15,"docHtml":null},{"index":17,"name":"Show Pace Warnings","x0":3006.15,"x1":3150.15,"docHtml":null},{"index":18,"name":"Dismiss Pace Warning","x0":3175.15,"x1":3319.15,"docHtml":null},{"index":19,"name":"Snooze Pace Warning","x0":3344.15,"x1":3488.15,"docHtml":null},{"index":20,"name":"Show Pace Warning State","x0":3513.15,"x1":3657.15,"docHtml":null},{"index":21,"name":"Pause Budget Automation","x0":3682.15,"x1":3826.15,"docHtml":null},{"index":22,"name":"Resume Budget Automation","x0":3851.15,"x1":3995.15,"docHtml":null},{"index":23,"name":"Show Automation State","x0":4020.15,"x1":4164.15,"docHtml":null},{"index":24,"name":"Read Budget Through MCP","x0":4189.15,"x1":4333.15,"docHtml":null},{"index":25,"name":"View Household Dashboard","x0":4358.15,"x1":4502.15,"docHtml":null}],"rowLabels":{"x0":-22.85,"x1":135.15}}</metadata><style>.em-slice-dim{opacity:.15;transition:opacity .15s ease}</style>
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 687.09)">
 <title>EventModel</title>
 <polygon fill="white" stroke="none" points="-4,4 -4,-687.09 4502.15,-687.09 4502.15,4 -4,4"/>
 <text xml:space="preserve" text-anchor="middle" x="2249.07" y="-662.89" font-family="Helvetica,sans-Serif" font-size="18.00">Budgeting</text>
 <!-- __row_0 -->
-<g class="em-edges"><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M201.15,-171.71 L201.15,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M201.15,-525.57 L201.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M370.15,-223.31 L370.15,-525.57" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M539.15,-171.71 L539.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M708.15,-223.31 L708.15,-525.57" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M877.15,-171.71 L877.15,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M1046.15,-223.31 L1046.15,-525.57" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1215.15,-171.71 L1215.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M1384.15,-437.98 L1384.15,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1384.15,-171.71 L1384.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M1553.15,-437.98 L1553.15,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1553.15,-171.71 L1553.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M1722.15,-223.31 L1722.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1891.15,-171.71 L1891.15,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M1891.15,-525.57 L1891.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2060.15,-223.31 L2060.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M2229.15,-171.71 L2229.15,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M2229.15,-525.57 L2229.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2398.15,-223.31 L2398.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2567.15,-223.31 L2567.15,-525.57" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M2736.15,-171.71 L2736.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2905.15,-223.31 L2905.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M3074.15,-223.31 L3074.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M3243.15,-437.98 L3243.15,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M3243.15,-171.71 L3243.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M3412.15,-437.98 L3412.15,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M3412.15,-171.71 L3412.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M3581.15,-223.31 L3581.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M3750.15,-437.98 L3750.15,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M3750.15,-171.71 L3750.15,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M3919.15,-437.98 L3919.15,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M3919.15,-171.71 L3919.15,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M4088.15,-223.31 L4088.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M4257.15,-223.31 L4257.15,-262.79" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M4426.15,-223.31 L4426.15,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M201.15,-135.71 C201.15,-188.27 370.15,-119.15 370.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M539.15,-44.64 C539.15,-134.64 708.15,-81.71 708.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M201.15,-135.71 C201.15,-188.27 1046.15,-119.15 1046.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M877.15,-135.71 C877.15,-188.27 1046.15,-119.15 1046.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1215.15,-44.64 C1215.15,-134.64 1722.15,-81.71 1722.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1384.15,-44.64 C1384.15,-134.64 1722.15,-81.71 1722.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1553.15,-44.64 C1553.15,-134.64 1722.15,-81.71 1722.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1891.15,-135.71 C1891.15,-188.27 2060.15,-119.15 2060.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2229.15,-135.71 C2229.15,-188.27 2398.15,-119.15 2398.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1891.15,-135.71 C1891.15,-188.27 2567.15,-119.15 2567.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1891.15,-135.71 C1891.15,-188.27 2905.15,-119.15 2905.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2736.15,-44.64 C2736.15,-134.64 2905.15,-81.71 2905.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2736.15,-44.64 C2736.15,-134.64 3074.15,-81.71 3074.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M3243.15,-44.64 C3243.15,-134.64 3581.15,-81.71 3581.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M3412.15,-44.64 C3412.15,-134.64 3581.15,-81.71 3581.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M3750.15,-135.71 C3750.15,-188.27 4088.15,-119.15 4088.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M3919.15,-135.71 C3919.15,-188.27 4088.15,-119.15 4088.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1891.15,-135.71 C1891.15,-188.27 4257.15,-119.15 4257.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2736.15,-44.64 C2736.15,-141.2 4257.15,-141.2 4257.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1891.15,-135.71 C1891.15,-188.27 4426.15,-119.15 4426.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2736.15,-44.64 C2736.15,-141.2 4426.15,-141.2 4426.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M370.15,-525.57 C370.15,-435.57 539.15,-313.31 539.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M708.15,-525.57 C708.15,-435.57 877.15,-313.31 877.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M1046.15,-525.57 C1046.15,-435.57 1215.15,-313.31 1215.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M2567.15,-525.57 C2567.15,-435.57 2736.15,-313.31 2736.15,-223.31" marker-end="url(#em-arrow-5F6368)"/></g><g id="node1" class="node">
+<g class="em-edges"><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M201.15,-171.71 L201.15,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M201.15,-525.57 L201.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M539.15,-171.71 L539.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M539.15,-525.57 L539.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M877.15,-171.71 L877.15,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M877.15,-525.57 L877.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1215.15,-171.71 L1215.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M1215.15,-525.57 L1215.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M1384.15,-437.98 L1384.15,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1384.15,-171.71 L1384.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M1553.15,-437.98 L1553.15,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1553.15,-171.71 L1553.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M1722.15,-223.31 L1722.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M1891.15,-171.71 L1891.15,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M1891.15,-525.57 L1891.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2060.15,-223.31 L2060.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M2229.15,-171.71 L2229.15,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M2229.15,-525.57 L2229.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2398.15,-223.31 L2398.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M2736.15,-171.71 L2736.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#5F6368" stroke-width="1.5" d="M2736.15,-525.57 L2736.15,-223.31" marker-end="url(#em-arrow-5F6368)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2905.15,-223.31 L2905.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M3074.15,-223.31 L3074.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M3243.15,-437.98 L3243.15,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M3243.15,-171.71 L3243.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M3412.15,-437.98 L3412.15,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M3412.15,-171.71 L3412.15,-44.64" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M3581.15,-223.31 L3581.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M3750.15,-437.98 L3750.15,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M3750.15,-171.71 L3750.15,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#3C4043" stroke-width="1.5" d="M3919.15,-437.98 L3919.15,-223.31" marker-end="url(#em-arrow-3C4043)"/><path fill="none" stroke="#2B6CB0" stroke-width="1.5" d="M3919.15,-171.71 L3919.15,-135.71" marker-end="url(#em-arrow-2B6CB0)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M4088.15,-223.31 L4088.15,-437.98" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M4257.15,-223.31 L4257.15,-262.79" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M4426.15,-223.31 L4426.15,-350.38" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M201.15,-135.71 C201.15,-188.27 370.15,-119.15 370.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M370.15,-223.31 C370.15,-313.31 539.15,-435.57 539.15,-525.57" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M539.15,-44.64 C539.15,-134.64 708.15,-81.71 708.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M708.15,-223.31 C708.15,-313.31 877.15,-435.57 877.15,-525.57" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M201.15,-135.71 C201.15,-188.27 1046.15,-119.15 1046.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M877.15,-135.71 C877.15,-188.27 1046.15,-119.15 1046.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M1046.15,-223.31 C1046.15,-313.31 1215.15,-435.57 1215.15,-525.57" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1215.15,-44.64 C1215.15,-134.64 1722.15,-81.71 1722.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1384.15,-44.64 C1384.15,-134.64 1722.15,-81.71 1722.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1553.15,-44.64 C1553.15,-134.64 1722.15,-81.71 1722.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1891.15,-135.71 C1891.15,-188.27 2060.15,-119.15 2060.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2229.15,-135.71 C2229.15,-188.27 2398.15,-119.15 2398.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1891.15,-135.71 C1891.15,-188.27 2567.15,-119.15 2567.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#2F855A" stroke-width="1.5" d="M2567.15,-223.31 C2567.15,-313.31 2736.15,-435.57 2736.15,-525.57" marker-end="url(#em-arrow-2F855A)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1891.15,-135.71 C1891.15,-188.27 2905.15,-119.15 2905.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2736.15,-44.64 C2736.15,-134.64 2905.15,-81.71 2905.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2736.15,-44.64 C2736.15,-134.64 3074.15,-81.71 3074.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M3243.15,-44.64 C3243.15,-134.64 3581.15,-81.71 3581.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M3412.15,-44.64 C3412.15,-134.64 3581.15,-81.71 3581.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M3750.15,-135.71 C3750.15,-188.27 4088.15,-119.15 4088.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M3919.15,-135.71 C3919.15,-188.27 4088.15,-119.15 4088.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1891.15,-135.71 C1891.15,-188.27 4257.15,-119.15 4257.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2736.15,-44.64 C2736.15,-141.2 4257.15,-141.2 4257.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M1891.15,-135.71 C1891.15,-188.27 4426.15,-119.15 4426.15,-171.71" marker-end="url(#em-arrow-B7791F)"/><path fill="none" stroke="#B7791F" stroke-width="1.5" d="M2736.15,-44.64 C2736.15,-141.2 4426.15,-141.2 4426.15,-171.71" marker-end="url(#em-arrow-B7791F)"/></g><g id="node1" class="node">
 <title>__row_0</title>
 </g>
 <!-- __row_1 -->
@@ -97,7 +97,7 @@
 <!-- __row_7&#45;&gt;__ph_7_0 -->
 <!-- __hdr_1 -->
 <g id="node10" class="node">
-<title>Prepare Category Initialization — Automation · no doc yet</title>
+<title>Prepare Category Initialization — State View · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="442.15,-652.05 298.15,-652.05 298.15,-618.93 442.15,-618.93 442.15,-652.05"/>
 <text xml:space="preserve" text-anchor="middle" x="370.15" y="-638.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Prepare Category</text>
 <text xml:space="preserve" text-anchor="middle" x="370.15" y="-626.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Initialization</text>
@@ -106,71 +106,65 @@
 <!-- __hdr_0&#45;&gt;account_selection_completed -->
 <!-- __hdr_2 -->
 <g id="node11" class="node">
-<title>Create Category — State Change · no doc yet</title>
+<title>Create Category — Automation · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="611.15,-652.05 467.15,-652.05 467.15,-618.93 611.15,-618.93 611.15,-652.05"/>
 <text xml:space="preserve" text-anchor="middle" x="539.15" y="-632.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Create Category</text>
 </g>
 <!-- __hdr_1&#45;&gt;__hdr_2 -->
-<!-- category_taxonomy_initializer -->
-<g data-slice="1" id="node36" class="node">
-<title>category_taxonomy_initializer</title>
-<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M430.15,-570.21C430.15,-570.21 310.15,-570.21 310.15,-570.21 304.15,-570.21 298.15,-564.21 298.15,-558.21 298.15,-558.21 298.15,-537.57 298.15,-537.57 298.15,-531.57 304.15,-525.57 310.15,-525.57 310.15,-525.57 430.15,-525.57 430.15,-525.57 436.15,-525.57 442.15,-531.57 442.15,-537.57 442.15,-537.57 442.15,-558.21 442.15,-558.21 442.15,-564.21 436.15,-570.21 430.15,-570.21"/>
-<text xml:space="preserve" text-anchor="middle" x="370.15" y="-551.19" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Category Taxonomy</text>
-<text xml:space="preserve" text-anchor="middle" x="370.15" y="-537.99" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Initializer</text>
-</g>
-<!-- __hdr_1&#45;&gt;category_taxonomy_initializer -->
+<!-- __ph_1_1 -->
+<!-- __hdr_1&#45;&gt;__ph_1_1 -->
 <!-- __hdr_3 -->
 <g id="node12" class="node">
-<title>Prepare Budget Category Membership — Automation · no doc yet</title>
+<title>Prepare Budget Category Membership — State View · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="780.15,-652.05 636.15,-652.05 636.15,-618.93 780.15,-618.93 780.15,-652.05"/>
 <text xml:space="preserve" text-anchor="middle" x="708.15" y="-638.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Prepare Budget</text>
 <text xml:space="preserve" text-anchor="middle" x="708.15" y="-626.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Category Membership</text>
 </g>
 <!-- __hdr_2&#45;&gt;__hdr_3 -->
-<!-- __ph_1_2 -->
-<!-- __hdr_2&#45;&gt;__ph_1_2 -->
+<!-- category_taxonomy_initializer -->
+<g data-slice="2" id="node37" class="node">
+<title>category_taxonomy_initializer</title>
+<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M599.15,-570.21C599.15,-570.21 479.15,-570.21 479.15,-570.21 473.15,-570.21 467.15,-564.21 467.15,-558.21 467.15,-558.21 467.15,-537.57 467.15,-537.57 467.15,-531.57 473.15,-525.57 479.15,-525.57 479.15,-525.57 599.15,-525.57 599.15,-525.57 605.15,-525.57 611.15,-531.57 611.15,-537.57 611.15,-537.57 611.15,-558.21 611.15,-558.21 611.15,-564.21 605.15,-570.21 599.15,-570.21"/>
+<text xml:space="preserve" text-anchor="middle" x="539.15" y="-551.19" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Category Taxonomy</text>
+<text xml:space="preserve" text-anchor="middle" x="539.15" y="-537.99" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Initializer</text>
+</g>
+<!-- __hdr_2&#45;&gt;category_taxonomy_initializer -->
 <!-- __hdr_4 -->
 <g id="node13" class="node">
-<title>Add Category To Budget — State Change · no doc yet</title>
+<title>Add Category To Budget — Automation · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="949.15,-652.05 805.15,-652.05 805.15,-618.93 949.15,-618.93 949.15,-652.05"/>
 <text xml:space="preserve" text-anchor="middle" x="877.15" y="-638.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Add Category To</text>
 <text xml:space="preserve" text-anchor="middle" x="877.15" y="-626.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Budget</text>
 </g>
 <!-- __hdr_3&#45;&gt;__hdr_4 -->
-<!-- budget_category_initializer -->
-<g data-slice="3" id="node38" class="node">
-<title>budget_category_initializer</title>
-<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M768.15,-570.21C768.15,-570.21 648.15,-570.21 648.15,-570.21 642.15,-570.21 636.15,-564.21 636.15,-558.21 636.15,-558.21 636.15,-537.57 636.15,-537.57 636.15,-531.57 642.15,-525.57 648.15,-525.57 648.15,-525.57 768.15,-525.57 768.15,-525.57 774.15,-525.57 780.15,-531.57 780.15,-537.57 780.15,-537.57 780.15,-558.21 780.15,-558.21 780.15,-564.21 774.15,-570.21 768.15,-570.21"/>
-<text xml:space="preserve" text-anchor="middle" x="708.15" y="-551.19" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Budget Category</text>
-<text xml:space="preserve" text-anchor="middle" x="708.15" y="-537.99" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Initializer</text>
-</g>
-<!-- __hdr_3&#45;&gt;budget_category_initializer -->
+<!-- __ph_1_3 -->
+<!-- __hdr_3&#45;&gt;__ph_1_3 -->
 <!-- __hdr_5 -->
 <g id="node14" class="node">
-<title>Prepare Category Targets — Automation · no doc yet</title>
+<title>Prepare Category Targets — State View · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="1118.15,-652.05 974.15,-652.05 974.15,-618.93 1118.15,-618.93 1118.15,-652.05"/>
 <text xml:space="preserve" text-anchor="middle" x="1046.15" y="-638.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Prepare Category</text>
 <text xml:space="preserve" text-anchor="middle" x="1046.15" y="-626.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Targets</text>
 </g>
 <!-- __hdr_4&#45;&gt;__hdr_5 -->
-<!-- __ph_1_4 -->
-<!-- __hdr_4&#45;&gt;__ph_1_4 -->
+<!-- budget_category_initializer -->
+<g data-slice="4" id="node39" class="node">
+<title>budget_category_initializer</title>
+<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M937.15,-570.21C937.15,-570.21 817.15,-570.21 817.15,-570.21 811.15,-570.21 805.15,-564.21 805.15,-558.21 805.15,-558.21 805.15,-537.57 805.15,-537.57 805.15,-531.57 811.15,-525.57 817.15,-525.57 817.15,-525.57 937.15,-525.57 937.15,-525.57 943.15,-525.57 949.15,-531.57 949.15,-537.57 949.15,-537.57 949.15,-558.21 949.15,-558.21 949.15,-564.21 943.15,-570.21 937.15,-570.21"/>
+<text xml:space="preserve" text-anchor="middle" x="877.15" y="-551.19" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Budget Category</text>
+<text xml:space="preserve" text-anchor="middle" x="877.15" y="-537.99" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Initializer</text>
+</g>
+<!-- __hdr_4&#45;&gt;budget_category_initializer -->
 <!-- __hdr_6 -->
 <g id="node15" class="node">
-<title>Propose Category Target — State Change · no doc yet</title>
+<title>Propose Category Target — Automation · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="1287.15,-652.05 1143.15,-652.05 1143.15,-618.93 1287.15,-618.93 1287.15,-652.05"/>
 <text xml:space="preserve" text-anchor="middle" x="1215.15" y="-638.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Propose Category</text>
 <text xml:space="preserve" text-anchor="middle" x="1215.15" y="-626.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Target</text>
 </g>
 <!-- __hdr_5&#45;&gt;__hdr_6 -->
-<!-- target_inference_automation -->
-<g data-slice="5" id="node40" class="node">
-<title>target_inference_automation</title>
-<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M1106.15,-570.21C1106.15,-570.21 986.15,-570.21 986.15,-570.21 980.15,-570.21 974.15,-564.21 974.15,-558.21 974.15,-558.21 974.15,-537.57 974.15,-537.57 974.15,-531.57 980.15,-525.57 986.15,-525.57 986.15,-525.57 1106.15,-525.57 1106.15,-525.57 1112.15,-525.57 1118.15,-531.57 1118.15,-537.57 1118.15,-537.57 1118.15,-558.21 1118.15,-558.21 1118.15,-564.21 1112.15,-570.21 1106.15,-570.21"/>
-<text xml:space="preserve" text-anchor="middle" x="1046.15" y="-551.19" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Target Inference</text>
-<text xml:space="preserve" text-anchor="middle" x="1046.15" y="-537.99" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Automation</text>
-</g>
-<!-- __hdr_5&#45;&gt;target_inference_automation -->
+<!-- __ph_1_5 -->
+<!-- __hdr_5&#45;&gt;__ph_1_5 -->
 <!-- __hdr_7 -->
 <g id="node16" class="node">
 <title>Approve Category Target — State Change · no doc yet</title>
@@ -179,8 +173,14 @@
 <text xml:space="preserve" text-anchor="middle" x="1384.15" y="-626.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Target</text>
 </g>
 <!-- __hdr_6&#45;&gt;__hdr_7 -->
-<!-- __ph_1_6 -->
-<!-- __hdr_6&#45;&gt;__ph_1_6 -->
+<!-- target_inference_automation -->
+<g data-slice="6" id="node41" class="node">
+<title>target_inference_automation</title>
+<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M1275.15,-570.21C1275.15,-570.21 1155.15,-570.21 1155.15,-570.21 1149.15,-570.21 1143.15,-564.21 1143.15,-558.21 1143.15,-558.21 1143.15,-537.57 1143.15,-537.57 1143.15,-531.57 1149.15,-525.57 1155.15,-525.57 1155.15,-525.57 1275.15,-525.57 1275.15,-525.57 1281.15,-525.57 1287.15,-531.57 1287.15,-537.57 1287.15,-537.57 1287.15,-558.21 1287.15,-558.21 1287.15,-564.21 1281.15,-570.21 1275.15,-570.21"/>
+<text xml:space="preserve" text-anchor="middle" x="1215.15" y="-551.19" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Target Inference</text>
+<text xml:space="preserve" text-anchor="middle" x="1215.15" y="-537.99" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Automation</text>
+</g>
+<!-- __hdr_6&#45;&gt;target_inference_automation -->
 <!-- __hdr_8 -->
 <g id="node17" class="node">
 <title>Adjust Category Target — State Change · no doc yet</title>
@@ -255,7 +255,7 @@
 <!-- __hdr_12&#45;&gt;category_edit_applied -->
 <!-- __hdr_14 -->
 <g id="node23" class="node">
-<title>Prepare Pace Evaluation — Automation · no doc yet</title>
+<title>Prepare Pace Evaluation — State View · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="2639.15,-652.05 2495.15,-652.05 2495.15,-618.93 2639.15,-618.93 2639.15,-652.05"/>
 <text xml:space="preserve" text-anchor="middle" x="2567.15" y="-638.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Prepare Pace</text>
 <text xml:space="preserve" text-anchor="middle" x="2567.15" y="-626.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Evaluation</text>
@@ -265,20 +265,14 @@
 <!-- __hdr_13&#45;&gt;__ph_1_13 -->
 <!-- __hdr_15 -->
 <g id="node24" class="node">
-<title>Evaluate Category Pace — State Change · no doc yet</title>
+<title>Evaluate Category Pace — Automation · no doc yet</title>
 <polygon fill="#e3e7eb" stroke="#c7cdd4" points="2808.15,-652.05 2664.15,-652.05 2664.15,-618.93 2808.15,-618.93 2808.15,-652.05"/>
 <text xml:space="preserve" text-anchor="middle" x="2736.15" y="-638.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Evaluate Category</text>
 <text xml:space="preserve" text-anchor="middle" x="2736.15" y="-626.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Pace</text>
 </g>
 <!-- __hdr_14&#45;&gt;__hdr_15 -->
-<!-- pace_evaluation_automation -->
-<g data-slice="14" id="node49" class="node">
-<title>pace_evaluation_automation</title>
-<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M2627.15,-570.21C2627.15,-570.21 2507.15,-570.21 2507.15,-570.21 2501.15,-570.21 2495.15,-564.21 2495.15,-558.21 2495.15,-558.21 2495.15,-537.57 2495.15,-537.57 2495.15,-531.57 2501.15,-525.57 2507.15,-525.57 2507.15,-525.57 2627.15,-525.57 2627.15,-525.57 2633.15,-525.57 2639.15,-531.57 2639.15,-537.57 2639.15,-537.57 2639.15,-558.21 2639.15,-558.21 2639.15,-564.21 2633.15,-570.21 2627.15,-570.21"/>
-<text xml:space="preserve" text-anchor="middle" x="2567.15" y="-551.19" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Pace Evaluation</text>
-<text xml:space="preserve" text-anchor="middle" x="2567.15" y="-537.99" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Automation</text>
-</g>
-<!-- __hdr_14&#45;&gt;pace_evaluation_automation -->
+<!-- __ph_1_14 -->
+<!-- __hdr_14&#45;&gt;__ph_1_14 -->
 <!-- __hdr_16 -->
 <g id="node25" class="node">
 <title>Show Monthly Dashboard — State View · no doc yet</title>
@@ -287,8 +281,14 @@
 <text xml:space="preserve" text-anchor="middle" x="2905.15" y="-626.49" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="10.00" fill="#1f2933">Dashboard</text>
 </g>
 <!-- __hdr_15&#45;&gt;__hdr_16 -->
-<!-- __ph_1_15 -->
-<!-- __hdr_15&#45;&gt;__ph_1_15 -->
+<!-- pace_evaluation_automation -->
+<g data-slice="15" id="node50" class="node">
+<title>pace_evaluation_automation</title>
+<path fill="#dbdbdb" stroke="#5f6368" stroke-width="1.3" d="M2796.15,-570.21C2796.15,-570.21 2676.15,-570.21 2676.15,-570.21 2670.15,-570.21 2664.15,-564.21 2664.15,-558.21 2664.15,-558.21 2664.15,-537.57 2664.15,-537.57 2664.15,-531.57 2670.15,-525.57 2676.15,-525.57 2676.15,-525.57 2796.15,-525.57 2796.15,-525.57 2802.15,-525.57 2808.15,-531.57 2808.15,-537.57 2808.15,-537.57 2808.15,-558.21 2808.15,-558.21 2808.15,-564.21 2802.15,-570.21 2796.15,-570.21"/>
+<text xml:space="preserve" text-anchor="middle" x="2736.15" y="-551.19" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Pace Evaluation</text>
+<text xml:space="preserve" text-anchor="middle" x="2736.15" y="-537.99" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Automation</text>
+</g>
+<!-- __hdr_15&#45;&gt;pace_evaluation_automation -->
 <!-- __hdr_17 -->
 <g id="node26" class="node">
 <title>Show Pace Warnings — State View · no doc yet</title>
@@ -378,26 +378,26 @@
 <!-- __hdr_24&#45;&gt;__ph_1_24 -->
 <!-- __ph_1_25 -->
 <!-- __hdr_25&#45;&gt;__ph_1_25 -->
-<!-- account_selection_completed&#45;&gt;category_taxonomy_initializer -->
+<!-- account_selection_completed&#45;&gt;__ph_1_1 -->
 <!-- account_selection_completed&#45;&gt;__ph_2_0 -->
-<!-- category_taxonomy_initializer&#45;&gt;__ph_1_2 -->
+<!-- __ph_1_1&#45;&gt;category_taxonomy_initializer -->
 <!-- __ph_2_1 -->
-<!-- category_taxonomy_initializer&#45;&gt;__ph_2_1 -->
-<!-- __ph_1_2&#45;&gt;budget_category_initializer -->
+<!-- __ph_1_1&#45;&gt;__ph_2_1 -->
+<!-- category_taxonomy_initializer&#45;&gt;__ph_1_3 -->
 <!-- __ph_2_2 -->
-<!-- __ph_1_2&#45;&gt;__ph_2_2 -->
-<!-- budget_category_initializer&#45;&gt;__ph_1_4 -->
+<!-- category_taxonomy_initializer&#45;&gt;__ph_2_2 -->
+<!-- __ph_1_3&#45;&gt;budget_category_initializer -->
 <!-- __ph_2_3 -->
-<!-- budget_category_initializer&#45;&gt;__ph_2_3 -->
-<!-- __ph_1_4&#45;&gt;target_inference_automation -->
+<!-- __ph_1_3&#45;&gt;__ph_2_3 -->
+<!-- budget_category_initializer&#45;&gt;__ph_1_5 -->
 <!-- __ph_2_4 -->
-<!-- __ph_1_4&#45;&gt;__ph_2_4 -->
-<!-- target_inference_automation&#45;&gt;__ph_1_6 -->
+<!-- budget_category_initializer&#45;&gt;__ph_2_4 -->
+<!-- __ph_1_5&#45;&gt;target_inference_automation -->
 <!-- __ph_2_5 -->
-<!-- target_inference_automation&#45;&gt;__ph_2_5 -->
-<!-- __ph_1_6&#45;&gt;__ph_1_7 -->
+<!-- __ph_1_5&#45;&gt;__ph_2_5 -->
+<!-- target_inference_automation&#45;&gt;__ph_1_7 -->
 <!-- __ph_2_6 -->
-<!-- __ph_1_6&#45;&gt;__ph_2_6 -->
+<!-- target_inference_automation&#45;&gt;__ph_2_6 -->
 <!-- __ph_1_7&#45;&gt;__ph_1_8 -->
 <!-- target_approval_screen -->
 <g data-slice="7" id="node68" class="node">
@@ -440,7 +440,7 @@
 <!-- category_edit_applied&#45;&gt;__ph_1_13 -->
 <!-- __ph_2_12 -->
 <!-- category_edit_applied&#45;&gt;__ph_2_12 -->
-<!-- __ph_1_13&#45;&gt;pace_evaluation_automation -->
+<!-- __ph_1_13&#45;&gt;__ph_1_14 -->
 <!-- budget_dashboard_screen -->
 <g data-slice="13" id="node74" class="node">
 <title>budget_dashboard_screen</title>
@@ -449,12 +449,12 @@
 <text xml:space="preserve" text-anchor="middle" x="2398.15" y="-450.4" font-family="Helvetica,sans-Serif" font-size="11.00" fill="#202124">Screen</text>
 </g>
 <!-- __ph_1_13&#45;&gt;budget_dashboard_screen -->
-<!-- pace_evaluation_automation&#45;&gt;__ph_1_15 -->
+<!-- __ph_1_14&#45;&gt;pace_evaluation_automation -->
 <!-- __ph_2_14 -->
-<!-- pace_evaluation_automation&#45;&gt;__ph_2_14 -->
-<!-- __ph_1_15&#45;&gt;__ph_1_16 -->
+<!-- __ph_1_14&#45;&gt;__ph_2_14 -->
+<!-- pace_evaluation_automation&#45;&gt;__ph_1_16 -->
 <!-- __ph_2_15 -->
-<!-- __ph_1_15&#45;&gt;__ph_2_15 -->
+<!-- pace_evaluation_automation&#45;&gt;__ph_2_15 -->
 <!-- __ph_1_16&#45;&gt;__ph_1_17 -->
 <!-- budget_dashboard_screen_2 -->
 <g data-slice="16" id="node77" class="node">

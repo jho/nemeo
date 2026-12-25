@@ -94,6 +94,6 @@ slice "Review Sync Status" {
 }
 
 slice "Show Manual Sync Status" {
-  view Connection Sync Status again from "Manual Sync Requested"
+  view Connection Sync Status again
   ui Connection Status Screen @User
 }

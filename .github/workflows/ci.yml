@@ -15,6 +15,8 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v7
@@ -37,6 +39,15 @@ jobs:
 
       - name: Validate event model system
         run: ./node_modules/.bin/em system docs/event-model/system.yaml
+
+      - name: Check cross-model glossary
+        run: ./node_modules/.bin/em glossary docs/event-model/models/*/*.em --fail-on-conflicts
+
+      - name: Check slice ledgers
+        run: |
+          for model in docs/event-model/models/*/*.em; do
+            ./node_modules/.bin/em ledger "$model" --from origin/main
+          done
 
       - name: Render context diagrams
         run: bash scripts/render-event-models.sh
